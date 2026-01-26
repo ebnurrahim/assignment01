@@ -1,15 +1,11 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
-
-.open-sans-font {
-  font-family: "Inter", sans-serif;
-  font-optical-sizing: auto;
-  font-style: normal;
-}  
-html, body{
+  html, body{
     margin:0;
     padding: 0;
     width: 100%;
 } 
+* {
+    font-family: 'Inter', sans-serif;
+}
 *{
     margin:0;
     padding:0;
@@ -37,6 +33,7 @@ html, body{
     font-size:16px;
 
 }
+
 /* button style */
 .btn-primary{
     background-color: #30B868;
@@ -246,4 +243,90 @@ p{
 }
 .check-circle p{
     margin-bottom: 0px;
+}
+.ea section{
+    display:flex;
+    justify-content: center;
+    background-color: rgba(247, 246, 242, 1); 
+}
+.ea-card{
+    max-width:1900px;
+    text-align: center;
+}
+
+.ea-card h2{
+    margin-top:80px;
+    font-size:40px;
+    font-weight: 700px;
+    
+}
+.subtitle{
+    color:rgba(98, 115, 130, 1);
+    font-size:16px;
+    font-weight: 400;
+    line-height: 24px;
+    align-items: center;
+    margin-bottom:24px;
+}
+.ea-footer{
+    font-size:16px;
+    font-weight: 400;
+    margin-top:16px;
+}
+/* Container Background & Text Colors */
+.site-footer {
+  background-color: #001529; /* Dark navy blue from your design */
+  color: #ffffff;
+  padding: 40px 80px 20px 80px;
+  
+}
+
+/* Aligning Logo and Socials in the same row */
+.footer-top {
+  display: flex;
+  justify-content: space-between; /* Pushes content to opposite ends */
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+/* Logo Styling */
+.footer-logo img {
+  height: 60px; /* Adjust based on your logo size */
+}
+
+/* Social Section Styling */
+.footer-socials {
+  text-align: left;
+}
+
+.footer-socials h3{
+  font-size: 18px;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.social-icons{
+  display: flex;
+  gap: 15px; 
+}
+
+.social-icons img{
+  width: 24px;
+  height: 24px;
+  display: block;
+
+}
+
+/* Horizontal Line */
+.footer-divider {
+  border: 0;
+  border-top: 1px solid #2a3b4c; /* Subtle divider color */
+  margin: 20px 0;
+}
+
+/* Centered Copyright */
+.footer-bottom {
+  text-align: center;
+  font-size: 14px;
+  color: #cccccc;
 }
