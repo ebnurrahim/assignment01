@@ -36,7 +36,7 @@
 
 /* button style */
 .btn-primary{
-    background-color: #30B868;
+    background-color: rgba(70, 145, 101, 1);
     color:white;
     border: none;
     padding: 12px 16px;
@@ -292,7 +292,7 @@ p{
 }
 /* Container Background & Text Colors */
 .site-footer {
-  background-color: #001529; /* Dark navy blue from your design */
+  background-color:rgba(0, 25, 49, 1);
   color: #ffffff;
   padding: 40px 80px 20px 80px;
   
