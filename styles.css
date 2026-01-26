@@ -1,12 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
 
 .open-sans-font {
-  font-family: "Open Sans", sans-serif;
+  font-family: "Inter", sans-serif;
   font-optical-sizing: auto;
   font-style: normal;
-  font-variation-settings:
-}
-
+}  
+html, body{
+    margin:0;
+    padding: 0;
+    width: 100%;
+} 
 *{
     margin:0;
     padding:0;
@@ -48,7 +51,8 @@
     cursor: pointer;
 }
 .hero {
-    height: 700px;
+    width:100%;
+    min-height: 700px;
     display: flex;
     flex-direction: column; 
     align-items: center;    
@@ -56,11 +60,17 @@
     text-align: center;     
     color: white;
     background: url("assets/hero-bg.png") ;
-    /* background-repeat: no-repeat; */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+
 }
 .hero-container {
-    max-width: 900px;
+    width:100%;
+    max-width: 1100px;
     padding: 20px;
+    margin:0 auto;
 }
 .early-access {
     display: inline-block ; 
@@ -111,4 +121,129 @@ p{
     border-radius: 4px;
     cursor: pointer;
     color:white;
+}
+/* notes section */
+.notes-section{
+    padding: 120px;
+    gap:44px;
+}
+.notes-header h2{
+    font-size:48px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom:16px;
+}
+.notes-header p{
+    font-size:16px;
+    font-weight:400;
+    text-align:center;
+    margin-bottom: 44px;
+}
+
+.card-container{
+    display:flex;
+    justify-content: center;
+    gap:24px;
+
+}
+.card{
+    border-radius: 8px;
+    padding:24px;
+    background-color:#FFFFFF ;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06) ;
+    min-width:322px;
+    min-height:300px;
+
+}
+/* vector */
+.red-background{
+    width:60px;
+    height:60px;
+    background-color:rgba(249, 85, 85, 1);
+    display:flex;
+    border-radius: 50%;
+    margin:0 auto 16px;
+    align-items: center;
+    justify-content: center;
+}
+.card h3{
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom:16px;
+    text-align: center;
+    line-height: 100%;
+}
+.card p{
+    color: rgba(98, 115, 130, 1);
+    font-size: 16px;
+    font-weight: 400;
+    text-align:center;
+    line-height: 20px;
+}
+.solution-container{
+    max-width:1600px;
+    margin:0 auto;
+    display:flex;
+    align-items: center;
+    gap:60px;
+}
+.solution-image{
+    display:flex;
+    justify-content: center;
+}
+.solution-image img{
+    width:600px;
+    height:600px;
+    border-radius: 12px;
+}
+.solution-content{
+    text-align: left;
+}
+.green{
+    color:rgba(70, 145, 101, 1);
+    font-size:16px;
+    font-weight: 500;
+    line-height: 20px;
+    margin-bottom: 16px;
+
+
+}
+.solution-content h2{
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 100%;
+    color:rgba(0, 25, 49, 1);
+    margin-bottom: 16px;
+
+}
+.solution-content p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    color:rgba(98, 115, 130, 1);
+    margin-bottom: 16px;
+}
+.check-circle{
+    list-style:none;
+    padding:0;
+    
+}
+.check-circle li{
+    display:flex;
+    margin-bottom:16px ;
+    line-height: 20px;
+    font-size:16px;
+    font-weight: 500px;
+    color:rgba(0, 25, 49, 1);
+    gap:6px;
+}
+.check-icon{
+    width:20px;
+    height:20px;
+    display:flex;
+    justify-content: center;
+    
+}
+.check-circle p{
+    margin-bottom: 0px;
 }
